@@ -1,0 +1,16 @@
+Build/
+*.xcuserstate
+xcuserdata/
+.DS_Store
+DerivedData/
+*.mobileprovision
+*.p12
+*.p8
+*.xcarchive/
+*.ipa
+Cases/street.jpg
+Cases/park.jpg
+Results/*.png
+Results/street.jpg
+Results/park.jpg
+LocalResults/
